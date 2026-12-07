@@ -1,6 +1,6 @@
 Babel==2.18.0
 docxcompose==2.2.0
-docxtpl==0.20.2
+docform==1.1.0
 Jinja2==3.1.6
 lxml==6.1.1
 MarkupSafe==3.0.3

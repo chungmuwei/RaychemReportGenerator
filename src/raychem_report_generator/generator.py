@@ -4,7 +4,7 @@ import os
 import re
 import sys
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 TEST_EXPORT_PATH = "/Users/raymond/Desktop/code/python/RaychemReportGenerator/output"
 
